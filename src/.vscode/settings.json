@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "app_testselector.h": "c",
+        "app_outboardpingpong_test.h": "c",
+        "systemcontroller_types.h": "c"
+    }
+}
